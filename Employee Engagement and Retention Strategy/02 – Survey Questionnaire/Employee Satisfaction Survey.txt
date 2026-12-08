@@ -1,0 +1,71 @@
+Asterion Technologies – Employee Satisfaction Survey
+
+Purpose:This survey is created for an academic project to understand employee satisfaction and engagement. Sample/demo survey only.
+
+1. How satisfied are you with your current job?
+- Very Satisfied
+- Satisfied
+- Neutral
+- Dissatisfied
+- Very Dissatisfied
+
+2. How satisfied are you with the work environment?
+- Very Satisfied
+- Satisfied
+- Neutral
+- Dissatisfied
+- Very Dissatisfied
+
+3. Does your manager provide support when you need help?
+- Always
+- Often
+- Sometimes
+- Rarely
+- Never
+
+4. Are you satisfied with the career growth opportunities in the company?
+- Very Satisfied
+- Satisfied
+- Neutral
+- Dissatisfied
+- Very Dissatisfied
+
+5. Are you satisfied with the rewards and recognition provided by the company?
+- Very Satisfied
+- Satisfied
+- Neutral
+- Dissatisfied
+- Very Dissatisfied
+
+6. Do you have a healthy work-life balance?
+- Always
+- Often
+- Sometimes
+- Rarely
+- Never
+
+7. Do you receive enough opportunities to learn new skills?
+- Always
+- Often
+- Sometimes
+- Rarely
+- Never
+
+8. How satisfied are you with communication within the company?
+- Very Satisfied
+- Satisfied
+- Neutral
+- Dissatisfied
+- Very Dissatisfied
+
+9. Are you planning to continue working with this company?
+- Yes
+- No
+- Not Sure
+
+10. What is the main reason that may make you leave the company?
+- Better career opportunities
+- Low salary
+- Lack of recognition
+- Poor work environment
+- Work-life balance
